@@ -27,10 +27,16 @@ A browser-based 3D garden for young learners. Explore **four themed trails** and
 
 ### 🌌 Galaxy Store
 
+<p align="center">
+  <a href="https://galaxy-estore.vercel.app"><img src="https://raw.githubusercontent.com/adityakr1108/galaxy-store-ecommerce/97b1e4ae5704afce3f756b450460a9170fad4fa2/docs/galaxy-store-home.jpg" width="720" alt="Galaxy Store homepage with an Audio collection, category links, and trending products. Open the live demo."></a>
+</p>
+
 A responsive, cosmic-themed e-commerce project with product search and filters, wishlists, a shopping cart, and coupon codes. The admin dashboard covers product and order management and includes sales charts.
 
-**Stack** · React, TypeScript, Tailwind CSS, shadcn/ui, Recharts  
-[View the public repository](https://github.com/adityakr1108/galaxy-store-ecommerce) · [Explore the live demo](https://galaxy-estore.vercel.app)
+<a href="https://galaxy-estore.vercel.app"><img src="https://img.shields.io/badge/Explore_the_live_demo-5B21B6?style=for-the-badge" alt="Explore the Galaxy Store live demo"></a>
+<a href="https://github.com/adityakr1108/galaxy-store-ecommerce"><img src="https://img.shields.io/badge/View_source-334155?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="View Galaxy Store source"></a>
+
+**Stack** · React, TypeScript, Tailwind CSS, shadcn/ui, Recharts
 
 ## Tech stack
 
