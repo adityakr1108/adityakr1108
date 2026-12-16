@@ -25,12 +25,12 @@ A browser-based 3D garden for young learners. Explore **four themed trails** and
 
 **Stack** · React, Three.js, FastAPI, Supabase PostgreSQL and Storage
 
-### 🎙️ Smart AI Voice Assistant
+### 🌌 Galaxy Store
 
-A mobile app that records and transcribes conversations, uses Gemini to find action items and deadlines, and turns them into calendar reminders. Firebase handles sign-in and task history.
+A responsive, cosmic-themed e-commerce project with product search and filters, wishlists, a shopping cart, and coupon codes. The admin dashboard covers product and order management and includes sales charts.
 
-**Stack** · Flutter, Kotlin, Python, Gemini, Firebase  
-[View the Voice Assistant repository](https://github.com/adityakr1108/Smart-AI-Voice-Assistant-Mobile-App)
+**Stack** · React, TypeScript, Tailwind CSS, shadcn/ui, Recharts  
+[View the public repository](https://github.com/adityakr1108/galaxy-store-ecommerce) · [Explore the live demo](https://galaxy-estore.vercel.app)
 
 ## Tech stack
 
