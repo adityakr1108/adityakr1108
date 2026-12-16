@@ -1,107 +1,36 @@
-<h1 align="center">Hey there 👋, I'm Aditya Kumar</h1>
+# Hi, I’m Aditya Kumar 👋
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=00F7FF&center=true&vCenter=true&width=440&lines=AI+Explorer+%F0%9F%9A%80;+SpringBoot+Developer+%F0%9F%94%A5;Code.+Create.+Innovate." alt="Typing SVG" />
-</p>
+I build mobile and web apps, with a focus on AI-assisted workflows and interactive learning. I’m pursuing my degree at Lovely Professional University and currently exploring Flutter, Gemini, and Spring Boot.
 
----
+[LinkedIn](https://www.linkedin.com/in/aditya-kumar-11082003-babua/) · [Email](mailto:aditya.kr.agrawal11082@gmail.com) · [LeetCode](https://leetcode.com/u/aditya_Kumar_1108/)
 
-## 👨‍💻 About Me
+## Featured projects
 
-- 💡 I love building smart apps powered by AI & LLMs.
-- 🧠 Currently exploring deep into **Flutter**, **Gemini AI**, and **Spring Boot**.
-- 🔭 Building a Smart AI Voice Assistant that extracts action items & automates your calendar.
-- 🎓 Pursuing my degree at **Lovely Professional University**.
-- 📫 Email me at **aditya.kr.agrawal11082@gmail.com**
-- 🌐 [LinkedIn](https://www.linkedin.com/in/aditya-kumar-11082003-babua/)
+### 🌱 Little Botanists
 
----
+A browser-based 3D garden for young learners. Kids explore four themed trails and discover 22 plant models. When they walk up to a plant with sound enabled, the app reads a short description aloud. An illustrated gallery and quizzes help them revisit what they learned.
 
-## 🚀 Tech Stack I Work With
+**Stack** · React, Three.js, FastAPI, Supabase PostgreSQL and Storage
 
-<div align="center">
+[Explore the live demo](https://adityakr1108.github.io/Little-Botanists/#/main) · [View source](https://github.com/adityakr1108/Little-Botanists)
 
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="60" style="margin: 20px;" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="60" style="margin: 20px;" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="60" style="margin: 20px;" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" width="60" style="margin: 20px;" />
-  
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kotlin/kotlin-original.svg" width="60" style="margin: 20px;" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" width="60" style="margin: 20px;" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" width="60" style="margin: 20px;" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" width="60" style="margin: 20px;" />
-  
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="60" style="margin: 20px;" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="60" style="margin: 20px;" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/androidstudio/androidstudio-original.svg" width="60" style="margin: 20px;" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="60" style="margin: 20px;" />
+### 🎙️ Smart AI Voice Assistant
 
-</div>
+A mobile app that records and transcribes conversations, uses Gemini to find action items and deadlines, and turns them into calendar reminders. Firebase handles sign-in and task history.
 
----
+**Stack** · Flutter, Kotlin, Python, Gemini, Firebase
 
-## 📱 Featured Project
+[View source](https://github.com/adityakr1108/Smart-AI-Voice-Assistant-Mobile-App)
 
-### 🎤 [Smart AI Voice Assistant](https://github.com/adityakr1108/Smart-AI-Voice-Assistant-Mobile-App)
+## Technologies I use
 
-> A mobile app that records conversations, transcribes speech, extracts action items with Gemini AI, and creates calendar reminders.
+| Area | Technologies |
+| --- | --- |
+| Languages | Python, Java, Kotlin, C++ |
+| Mobile and web | Flutter, Android Studio, React, Three.js, HTML |
+| Backend and AI | FastAPI, Spring Boot, Node.js, Gemini |
+| Data and services | Supabase, PostgreSQL, Firebase, MongoDB, MySQL |
 
-🚀 Features:
-- 🎙️ Voice-to-text using Android APIs  
-- 🧠 Gemini-based NLP task extraction  
-- 📅 Auto date & time parsing  
-- 🪄 Smart task creation with reminders  
-- 🔐 User login and task history with Firebase
+## Coding activity
 
-> ⚙️ Stack: Flutter, Kotlin, Firebase, Gemini, Python (LLM)
-
-<p align="center">
-  <img src="https://github.com/adityakr1108/Smart-AI-Voice-Assistant-Mobile-App/blob/main/assets/demo.gif?raw=true" width="300" alt="App Demo"/>
-</p>
-
----
-
-## 📊 LeetCode Stats
-
-<p align="center">
-  <img src="https://leetcard.jacoblin.cool/aditya_Kumar_1108?theme=dark&font=Baloo+Bhai&ext=activity" alt="LeetCode Stats Card" />
-</p>
-
----
-
-## 🧠 Quote I Live By
-
-> *“Code like there’s no bug, debug like there’s no deadline.”*
-
----
-
-## 🧩 GitHub Stats & Graph
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=adityakr1108&show_icons=true&theme=radical&count_private=true" height="180"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=adityakr1108&layout=compact&theme=radical" height="180"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=adityakr1108&theme=radical&area=true&hide_border=true" />
-</p>
-
----
-
-## ⚡ Cool Developer Vibes
-
-<p align="center">
-  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="350" alt="Coding Animation" />
-</p>
-
----
-
-## 📫 Let's Connect
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/aditya-kumar-11082003-babua/)
-[![Gmail](https://img.shields.io/badge/Gmail-Contact-red?style=flat&logo=gmail)](mailto:aditya.kr.agrawal11082@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=flat&logo=github)](https://github.com/adityakr1108)
-
----
-
-<p align="center"><b>Thanks for stopping by! Happy coding 💻✨</b></p>
+[![LeetCode activity for Aditya Kumar](https://leetcard.jacoblin.cool/aditya_Kumar_1108?theme=dark&ext=activity)](https://leetcode.com/u/aditya_Kumar_1108/)
