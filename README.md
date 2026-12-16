@@ -28,7 +28,7 @@ A browser-based 3D garden for young learners. Explore **four themed trails** and
 ### 🌌 Galaxy Store
 
 <p align="center">
-  <a href="https://galaxy-estore.vercel.app"><img src="https://raw.githubusercontent.com/adityakr1108/galaxy-store-ecommerce/97b1e4ae5704afce3f756b450460a9170fad4fa2/docs/galaxy-store-home.jpg" width="720" alt="Galaxy Store homepage with an Audio collection, category links, and trending products. Open the live demo."></a>
+  <a href="https://galaxy-estore.vercel.app"><img src="https://raw.githubusercontent.com/adityakr1108/galaxy-store-ecommerce/95dd1afde113c40a029ad06f0458480d66d8b2a3/docs/galaxy-store-home.jpg" width="720" alt="Redesigned Galaxy Store homepage with a laptop feature, Audio collection, and category links. Open the live demo."></a>
 </p>
 
 A responsive, cosmic-themed e-commerce project with product search and filters, wishlists, a shopping cart, and coupon codes. The admin dashboard covers product and order management and includes sales charts.
