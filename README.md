@@ -1,54 +1,43 @@
 <h1 align="center">Aditya Kumar</h1>
 
-<p align="center"><strong>Mobile &amp; web development · AI-assisted workflows · Interactive 3D</strong></p>
+<p align="center"><strong>Mobile and web development · Backend APIs · Interactive 3D</strong></p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/aditya-kumar-11082003-babua/"><img src="https://img.shields.io/badge/LinkedIn-1D4ED8?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:aditya.kr.agrawal11082@gmail.com"><img src="https://img.shields.io/badge/Email-334155?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email"></a>
-  <a href="https://leetcode.com/u/aditya_Kumar_1108/"><img src="https://img.shields.io/badge/LeetCode-334155?style=for-the-badge&amp;logo=leetcode&amp;logoColor=FBBF24" alt="LeetCode"></a>
+  <a href="https://www.linkedin.com/in/aditya-kumar-11082003-babua/">LinkedIn</a> ·
+  <a href="mailto:aditya.kr.agrawal11082@gmail.com">Email</a> ·
+  <a href="https://leetcode.com/u/aditya_Kumar_1108/">LeetCode</a>
 </p>
 
-<p align="center">I’m studying at Lovely Professional University and building projects with Flutter, Gemini, Spring Boot, and the web.</p>
+I’m a student at Lovely Professional University. I build mobile and web applications and work across the frontend, API, and database. My recent projects use browser-based 3D for plant education and online shopping. I also work with Flutter and explore AI-assisted workflows with Gemini.
 
 ## Featured projects
 
-### 🌿 Little Botanists
+### Little Botanists
 
-<p align="center">
-  <a href="https://adityakr1108.github.io/Little-Botanists/#/main"><img src="https://msxyopzoujriapunpngi.supabase.co/storage/v1/object/public/garden-assets/media/coro_2.webp" width="720" alt="A lush garden path from the Little Botanists project artwork. Open the live demo."></a>
-</p>
+[Explore the garden](https://littlegarden.adityakr1108.tech/) · [Plant gallery](https://littlegarden.adityakr1108.tech/gallery) · [GitHub Pages demo](https://adityakr1108.github.io/Little-Botanists/#/main) · [Source code](https://github.com/adityakr1108/Little-Botanists)
 
-A browser-based 3D garden for young learners. Explore **four themed trails** and **22 plant models**, with narration that plays as you approach a plant after enabling sound. An illustrated gallery and quizzes help learners revisit what they discovered.
+<a href="https://littlegarden.adityakr1108.tech/"><img src="https://msxyopzoujriapunpngi.supabase.co/storage/v1/object/public/garden-assets/media/coro_2.webp" width="720" alt="A path through dense tropical foliage in the Little Botanists project artwork."></a>
 
-<a href="https://adityakr1108.github.io/Little-Botanists/#/main"><img src="https://img.shields.io/badge/Explore_the_live_demo-166534?style=for-the-badge" alt="Explore the live demo"></a>
-<a href="https://github.com/adityakr1108/Little-Botanists"><img src="https://img.shields.io/badge/View_source-334155?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="View Little Botanists source"></a>
+An educational 3D garden with four themed trails, narrated plant stops, and an illustrated gallery. Guests can explore freely, and signed-in learners can take quizzes and track their scores by garden. The 3D viewer loads when a learner enters a garden.
 
-**Stack** · React, Three.js, FastAPI, Supabase PostgreSQL and Storage
+**Built with** React, Vite, Three.js, FastAPI, Supabase PostgreSQL and Storage, and Redis.
 
-### 🌌 Galaxy Store
+### The Market Walk
 
-<p align="center">
-  <a href="https://galaxy-estore.vercel.app"><img src="https://raw.githubusercontent.com/adityakr1108/galaxy-store-ecommerce/95dd1afde113c40a029ad06f0458480d66d8b2a3/docs/galaxy-store-home.jpg" width="720" alt="Redesigned Galaxy Store homepage with a laptop feature, Audio collection, and category links. Open the live demo."></a>
-</p>
+[Shop the storefront](https://marketwalk.adityakr1108.tech/) · [Explore the 3D mall](https://marketwalk.adityakr1108.tech/mall) · [Source code](https://github.com/adityakr1108/The-Market-Walk)
 
-A responsive, cosmic-themed e-commerce project with product search and filters, wishlists, a shopping cart, and coupon codes. The admin dashboard covers product and order management and includes sales charts.
+<a href="https://marketwalk.adityakr1108.tech/"><img src="https://raw.githubusercontent.com/adityakr1108/The-Market-Walk/main/public/market-walk-hero.webp" width="720" alt="The Market Walk storefront artwork."></a>
 
-<a href="https://galaxy-estore.vercel.app"><img src="https://img.shields.io/badge/Explore_the_live_demo-5B21B6?style=for-the-badge" alt="Explore the Galaxy Store live demo"></a>
-<a href="https://github.com/adityakr1108/galaxy-store-ecommerce"><img src="https://img.shields.io/badge/View_source-334155?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="View Galaxy Store source"></a>
+An online marketplace with a classic storefront and a walkable 3D mall. Both share the same catalog, cart, and customer account. Shoppers can check delivery by Indian PIN code before checkout. Staff manage inventory, orders, and delivery zones from an admin dashboard.
 
-**Stack** · React, TypeScript, Tailwind CSS, shadcn/ui, Recharts
+**Built with** React, TypeScript, Three.js, Go, and Supabase PostgreSQL.
 
-## Tech stack
+## Technical skills
 
 | Area | Technologies |
-| :--- | :--- |
-| **Languages** | Python · Java · Kotlin · C++ |
-| **Mobile and web** | Flutter · Android Studio · React · Three.js · HTML |
-| **Backend and AI** | FastAPI · Spring Boot · Node.js · Gemini |
-| **Data and services** | Supabase · PostgreSQL · Firebase · MongoDB · MySQL |
-
-<details>
-<summary>LeetCode activity</summary>
-<br>
-<a href="https://leetcode.com/u/aditya_Kumar_1108/"><img src="https://leetcard.jacoblin.cool/aditya_Kumar_1108?theme=dark&amp;ext=activity" alt="LeetCode activity for Aditya Kumar"></a>
-</details>
+| --- | --- |
+| Languages | TypeScript, JavaScript, Python, Go, Java, Kotlin, C++, Dart |
+| Web and mobile | React, Vite, Three.js, HTML, Flutter, Android Studio |
+| Backend and AI | FastAPI, Spring Boot, Node.js, Gemini |
+| Data and infrastructure | PostgreSQL, Supabase, Redis, Firebase, MongoDB, MySQL |
+| Hosting and email | Cloudflare Pages, GitHub Pages, Render, Resend |
