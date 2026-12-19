@@ -1,0 +1,55 @@
+name: Contribution snake
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 4 * * *'
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/contribution-snake.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: contribution-snake
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out the profile repository
+        uses: actions/checkout@9f698171ed81b15d1823a05fc7211befd50c8ae0 # v6.0.3
+        with:
+          fetch-depth: 0
+
+      - name: Render the public contribution calendar
+        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3.5.0
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            generated/contribution-snake.svg?palette=github-light&color_snake=#6d28d9
+            generated/contribution-snake-dark.svg?palette=github-dark&color_snake=#c4b5fd
+
+      - name: Publish the SVGs to the contribution-art branch
+        shell: bash
+        run: |
+          if git show-ref --verify --quiet refs/remotes/origin/contribution-art; then
+            git switch --detach origin/contribution-art
+          else
+            git switch --orphan contribution-art
+          fi
+
+          mv generated/contribution-snake*.svg .
+          git add -- contribution-snake.svg contribution-snake-dark.svg
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+
+          git -c user.name='github-actions[bot]' \
+              -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+              commit -m 'Refresh contribution snake'
+          git push origin HEAD:refs/heads/contribution-art
